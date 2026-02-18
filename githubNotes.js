@@ -14,3 +14,6 @@
 // 5) add all file in stagging area --> git add .
 // 6) save files permanently in .git folder (take a snapshot of your file and save its hostory) --> git commit -m "any message"
 // 7) show all commits --> git log
+// 8)git status -->shows which files are untracked , which files are in stagging area , files to be commited. it also show which branch you are on
+
+
