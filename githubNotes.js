@@ -12,3 +12,5 @@
 // 3) create a git repository --> git init
 // 4) add a file in stagging area --> git add fileName
 // 5) add all file in stagging area --> git add .
+// 6) save files permanently in .git folder (take a snapshot of your file and save its hostory) --> git commit -m "any message"
+// 7) show all commits --> git log
