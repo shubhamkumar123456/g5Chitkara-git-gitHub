@@ -17,3 +17,20 @@
 // 8)git status -->shows which files are untracked , which files are in stagging area , files to be commited. it also show which branch you are on
 
 
+
+// Github --> it a website where you host you local git project
+// github commands -->
+// 1) create a account on github
+// 2) git config --global user.name "your github name"
+// 3) git config --global user.email "your github email"
+// 4) git config user.name --> it will show your github name if already added
+// 5) git config user.email --> it will show your github email if already added
+// 6) connect your local machine git project to online github project --> git remote add origin "online github repo link"
+
+// 7) rename current branch -->git branch -M newName
+// 8) push your local code to online github --> git push origin branchName
+// example --> git push origin main
+
+//9)remove connection from localrepo to online github repo --> git remote remove origin
+
+// 10)
